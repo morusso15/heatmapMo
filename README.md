@@ -51,6 +51,10 @@ Vercel deployment
 - HubSpot API
 - Vercel
 
+## Video Demo
+
+https://github.com/user-attachments/assets/b9b1871a-afad-4135-bffc-e31eaea54d2e
+
 ## Author
 
 Mo Russolillo  
